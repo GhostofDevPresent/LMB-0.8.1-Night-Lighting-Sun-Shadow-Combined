@@ -46,7 +46,7 @@ Important: The following installation sequence is recommended based on my own te
 
 Install LARP More Better v0.8.1 as normal.
 
-Install the combined Night Lighting + Sun Shadow build from this repository.
+Install the combined Night Lighting + Sun Shadow build from this repository by exctracting the content of the .zip next to your launcher file. Combine contents of /bin folder.
 
 After installing the combined build, reinstall Peacerabbit's original Sun Shadow Fix using its original installation instructions.
 
