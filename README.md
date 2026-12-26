@@ -8,11 +8,7 @@ This project combines improved nighttime building illumination with sharper sun 
 
 CRSN Night Lighting Fix
 
-Improved nighttime lighting around buildings.
-
-Better-looking illuminated buildings and environmental lights.
-
-Night Lighting launcher support.
+Randomised lights on buildings at night instead of them being all one at the same time, like the original game does.
 
 Peacerabbit Sun Shadow Fix
 
